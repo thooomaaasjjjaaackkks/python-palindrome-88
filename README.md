@@ -1,2 +1,4 @@
-# python-palindrome-88
+# Python Palindrome 88
+
 Verify palindrome strings in Python.
+
